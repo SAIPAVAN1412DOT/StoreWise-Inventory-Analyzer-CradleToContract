@@ -58,12 +58,7 @@ Only the issues file is required. Each extra file unlocks more tabs. Columns are
 
 All screenshots use generated sample data for a fertilizer plant. No company data is shown.
 
-## How to use
-1. Open `StoreWise.html` in a browser (Chrome or Edge).
-2. Drop your files, check the column mapping, and click **Run analysis**.
-3. Start with the Overview tab, then work through the others. Use **Export** to get the results in Excel.
 
-Live version: *add your GitHub Pages link here after enabling Pages.*
 
 ## Honest limits
 - Built and tested on generated data that follows standard SAP export structure. It has not yet been validated against a plant's full year of real data.
