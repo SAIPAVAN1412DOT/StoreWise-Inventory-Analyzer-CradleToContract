@@ -43,9 +43,18 @@ Only the issues file is required. Each extra file unlocks more tabs. Columns are
 - **Formula guide:** every figure has an (i) tooltip with its definition and formula.
 
 ## Screenshots
-![Data files](01-data-files.png)
-![Overview](02-overview.png)
-![S&OP](03-sop.png)
+
+**The four SAP-style input files** (material master, MB51 issues, MB52 stock, ME2N purchase orders)
+
+![Input files](01-data-files.png)
+
+**Item lookup:** one material, with its classes, stock levels and the working behind each number
+
+![Item lookup](02-item-lookup.png)
+
+**Formula guide:** every figure in the tool has a one-line definition and a formula
+
+![Formula guide](03-formula-guide.png)
 
 All screenshots use generated sample data for a fertilizer plant. No company data is shown.
 
